@@ -1,0 +1,21 @@
+{
+  "class_names": [
+    "Mild_Demented",
+    "Moderate_Demented",
+    "Non_Demented",
+    "Very_Mild_Demented"
+  ],
+  "metrics": {
+    "loss": 1.3597900867462158,
+    "accuracy": 0.25,
+    "auc": 0.6041666865348816,
+    "precision": 0.0,
+    "recall": 0.0
+  },
+  "class_weights": {
+    "0": 1.3333333333333333,
+    "1": 1.3333333333333333,
+    "2": 0.8,
+    "3": 0.8
+  }
+}

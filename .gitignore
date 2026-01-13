@@ -1,0 +1,24 @@
+alzheimers_env/
+intel_tf_env/
+venv/
+.venv/
+*.keras
+*.h5
+models/*.keras
+notebooks/*.keras
+notebooks/output_multimodal/*.keras
+*.pkl
+*.csv
+# Python bytecode (compiled files)
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local VS Code settings (optional, but recommended if they contain local paths)
+.vscode/
+
+# OS-specific clutter
+Thumbs.db
+.DS_Store
